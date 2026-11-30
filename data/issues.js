@@ -1,5 +1,581 @@
 export const issues = [
 {
+  "id": "2026-11-29",
+  "dateRange": "2026.11.23—2026.11.29",
+  "updatedAt": "2026-11-30",
+  "items": [
+    {
+      "id": "apr-brand501-acquisition-agreement-20261126",
+      "category": "Target Group",
+      "title": "APR拟以约3900亿韩元收购Dr.Melaxin母公司87.3%股权",
+      "publishedAt": "2026-11-26",
+      "eventAt": "2026-11-26",
+      "firstDisclosedAt": "2026-11-26",
+      "summary": "Medicube母公司APR签约收购Dr.Melaxin运营主体Brand501的87.3%股权，总投入约3900亿韩元，其中旧股收购约3200亿、增资700亿；预计12月31日完成。公司拟保留品牌独立运营，并共享全球分销、营销和运营资源。",
+      "industryImpact": [
+        "护肤品牌经营（分析）：此次控股交易拟为Dr.Melaxin引入APR的全球渠道、营销和运营资源；从TikTok Shop向Amazon及线下扩展，仍待交易完成后推进。"
+      ],
+      "score": 88,
+      "sourceMode": "official_disclosure",
+      "disclosureVerification": {
+        "publisherIdentityVerified": true,
+        "disclosureDateVerified": true,
+        "scope": "announcement",
+        "bodyRead": true
+      },
+      "sources": [
+        {
+          "name": "APR｜Brand501收购协议官方公告",
+          "kind": "official",
+          "url": "https://apr-blog.com/apr-drmelaxin-acquisition"
+        },
+        {
+          "name": "APR公司官网｜官方博客身份与日期入口",
+          "kind": "official",
+          "url": "https://apr-in.com/"
+        }
+      ],
+      "level": "重大变化"
+    },
+    {
+      "id": "baozun-q3-ai-roadmap-20261124",
+      "category": "Target Group",
+      "title": "宝尊三季度营收增长10.7%，电商板块调整后经营转亏",
+      "publishedAt": "2026-11-24",
+      "firstDisclosedAt": "2026-11-24",
+      "eventAt": "2026-07-01/2026-09-30",
+      "score": 85,
+      "summary": "宝尊11月24日披露，第三季度营收23.86亿元，同比增长10.7%；电商业务收入增长6.3%，但经调整经营结果由上年同期盈利2810万元转为亏损1220万元。品牌管理收入增长32.2%。公司同时明确为期15个月的电商业务AI部署路线图。",
+      "industryImpact": [
+        "TP经营：服务收入基本持平，增长更多来自产品销售和品牌管理扩张；电商收入增长未带来经营盈利改善。15个月AI部署路线图指向降本，但实际节省金额和客户覆盖仍待披露。"
+      ],
+      "sourceMode": "official_disclosure",
+      "disclosureVerification": {
+        "publisherIdentityVerified": true,
+        "disclosureDateVerified": true,
+        "bodyRead": true,
+        "scope": "announcement"
+      },
+      "sources": [
+        {
+          "name": "宝尊｜第三季度财报公司署名公告",
+          "kind": "official",
+          "url": "https://www.prnasia.com/story/557890-1.shtml",
+          "sourceChain": "baozun-q3-official"
+        }
+      ],
+      "level": "重大变化"
+    },
+    {
+      "id": "doubao-shopping-sidebar-20261124",
+      "category": "电商AI",
+      "title": "豆包灰测一级购物入口，对话选品连接抖音商城",
+      "publishedAt": "2026-11-24",
+      "eventAt": null,
+      "firstDisclosedAt": "2026-11-24",
+      "summary": "多家媒体11月24日实测发现，豆包App向部分用户开放一级“豆包购物”入口，可对话提需求、选品，再通过抖音电商购买。查看完整价格及下单前需关联抖音账号；全量开放时间未公布。",
+      "industryImpact": [
+        "获客与选品（分析）：商品发现从商城搜索进一步延伸到AI对话，商品规格、适用场景和评价信息的重要性上升。交易仍依托抖音体系，本次变化是入口升级，并非首次具备购物能力。"
+      ],
+      "score": 81,
+      "sources": [
+        {
+          "name": "界面新闻｜宋佳楠原创报道",
+          "kind": "independent",
+          "url": "https://www.jiemian.com/article/15366926.html",
+          "sourceChain": "jiemian-songjianan-own-report"
+        },
+        {
+          "name": "扬子晚报／紫牛新闻｜徐兢实测",
+          "kind": "independent",
+          "url": "https://www.yangtse.com/news/ch/202611/t20261124_415652.html",
+          "sourceChain": "yangtse-xujing-own-test"
+        },
+        {
+          "name": "蓝鲸新闻｜记者实测（财联社承载）",
+          "kind": "independent",
+          "url": "https://api3.cls.cn/share/article/2542637?app=&os=CailianpressWeb&sv=868",
+          "sourceChain": "lanjing-own-test"
+        }
+      ],
+      "level": "重要动态"
+    },
+    {
+      "id": "fragrance-cartel-ec-cma-20261125",
+      "category": "美妆",
+      "title": "三大香精供应商遭欧英反垄断处罚，涉及价格与谈判信息交换",
+      "publishedAt": "2026-11-25",
+      "eventAt": "2026-11-25",
+      "firstDisclosedAt": "2026-11-25",
+      "summary": "欧盟委员会11月25日对芬美意、奇华顿和IFF合计罚款4.719亿欧元，英国CMA同日另罚约8500万英镑。监管认定企业交换价格、谈判等敏感信息，涉及联合利华采购及部分日化、香水香精业务。",
+      "industryImpact": [
+        "香水与洗护供应链：执法涉及上游供应商协调价格和谈判策略，影响品牌采购的竞争条件。处罚并不直接改变供货价格，尚不能据此判断成本或零售价下降。"
+      ],
+      "score": 80,
+      "sourceMode": "official_disclosure",
+      "disclosureVerification": {
+        "publisherIdentityVerified": true,
+        "disclosureDateVerified": true,
+        "scope": "announcement",
+        "bodyRead": true
+      },
+      "sources": [
+        {
+          "name": "欧盟委员会｜香精卡特尔处罚原始通报",
+          "kind": "official",
+          "url": "https://ec.europa.eu/commission/presscorner/api/files/document/print/en/ip_26_2574/IP_26_2574_EN.pdf"
+        },
+        {
+          "name": "英国CMA｜香精供应商处罚及违规机制说明",
+          "kind": "official",
+          "url": "https://www.gov.uk/government/news/major-fragrance-suppliers-fined-85-million-by-the-cma-for-illegal-collusion"
+        }
+      ],
+      "level": "重要动态"
+    },
+    {
+      "id": "yatsen-q3-skincare-divestment-20261125",
+      "category": "护肤",
+      "title": "逸仙护肤收入增22.3%、彩妆降44.2%，11月完成皮可熊剥离",
+      "publishedAt": "2026-11-25",
+      "eventAt": "2026-11-25",
+      "firstDisclosedAt": "2026-11-25",
+      "summary": "逸仙三季度营收8.845亿元，同比下降11.4%；护肤收入6.001亿元、增长22.3%，占比升至67.8%，彩妆收入下降44.2%。公司同时披露，11月已完成皮可熊品牌剥离。",
+      "industryImpact": [
+        "品类布局：护肤增长与彩妆收缩并存，集团资源进一步向护肤倾斜。销售及营销支出虽减少，但营收降幅更大，费率从68.3%升至72.7%，增长结构改善尚未化解利润压力。"
+      ],
+      "score": 79,
+      "sourceMode": "official_disclosure",
+      "disclosureVerification": {
+        "publisherIdentityVerified": true,
+        "disclosureDateVerified": true,
+        "scope": "announcement",
+        "bodyRead": true
+      },
+      "sources": [
+        {
+          "name": "Yatsen｜2026第三季度财报署名公告",
+          "kind": "official",
+          "url": "https://www.prnewswire.com/news-releases/yatsen-announces-third-quarter-2026-financial-results-302950306.html"
+        }
+      ],
+      "level": "重要动态"
+    },
+    {
+      "id": "dihydroxyindole-new-dye-ingredient-20261123",
+      "category": "洗护",
+      "title": "二羟基吲哚获批染发新原料，使用浓度上限0.5%",
+      "publishedAt": "2026-11-23",
+      "eventAt": "2026-11-23",
+      "firstDisclosedAt": "2026-11-23",
+      "summary": "国家药监局批准二羟基吲哚用于染发类化妆品，允许使用浓度不超过0.5%。技术要求明确其存在潜在皮肤致敏性；监管解读指出，后续仍需完成成品配方开发、安全评估、注册和产业化。",
+      "industryImpact": [
+        "染发产品：新增一种可开发的原料路线，但原料获批不等于成品获准上市。使用浓度和致敏提示会约束配方与宣传，不能宣称“零过敏”或“绝对安全”。"
+      ],
+      "score": 77,
+      "sourceMode": "official_disclosure",
+      "disclosureVerification": {
+        "publisherIdentityVerified": true,
+        "disclosureDateVerified": true,
+        "scope": "announcement",
+        "bodyRead": true
+      },
+      "sources": [
+        {
+          "name": "国家药监局｜二羟基吲哚新原料技术要求",
+          "kind": "official",
+          "url": "https://www.nmpa.gov.cn/datasearch/attach/upload/HZP_XYL/YLZC/XYLJSYQB46yzrd2h2dy2s4dbyefjdnxfnipjwhiy20261123112319.pdf"
+        },
+        {
+          "name": "北京市药监局｜获批及后续产品转化解读",
+          "kind": "official",
+          "url": "https://yjj.beijing.gov.cn/yjj/zwgk20/yjxw/2026112317423642882/index.html"
+        },
+        {
+          "name": "科源制药｜协议及商业化安排公告（新浪完整镜像）",
+          "kind": "official",
+          "url": "https://money.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?id=12720149&stockid=301281"
+        }
+      ],
+      "eventType": "policy",
+      "implementationEvidence": [
+        {
+          "type": "regulatorInterpretation",
+          "sourceUrl": "https://yjj.beijing.gov.cn/yjj/zwgk20/yjxw/2026112317423642882/index.html",
+          "summary": "解释原料获批后的成品配方、安全评估、注册和产业化步骤。"
+        }
+      ],
+      "level": "重要动态"
+    },
+    {
+      "id": "huawei-agentarts-partner-plan-20261124",
+      "category": "电商AI",
+      "title": "华为云发布智能体伙伴开放计划，支持SaaS集成与行业定制",
+      "publishedAt": "2026-11-24",
+      "eventAt": "2026-11-24",
+      "summary": "华为云联合30多家首批伙伴发布智能体伙伴开放计划，开放AgentArts的开发、运行和治理能力。伙伴可嵌入现有SaaS，或定制行业方案向客户销售；源码仅向特定伙伴和客户开放。",
+      "industryImpact": [
+        "服务交付（分析）：TP/DP可评估利用现成运行与权限管理能力，把客服、商品和运营流程开发为客户服务。开放计划提供的是开发基础，不包含电商平台API或商家数据的自动授权。"
+      ],
+      "score": 73,
+      "sourceMode": "official_disclosure",
+      "sources": [
+        {
+          "name": "华为云｜伙伴开放计划新闻原稿",
+          "kind": "official",
+          "url": "https://www.huaweicloud.com/news/2026/20261125103743796.html",
+          "sourceChain": "huawei-official-plan"
+        }
+      ],
+      "disclosureVerification": {
+        "publisherIdentityVerified": true,
+        "disclosureDateVerified": true,
+        "bodyRead": true,
+        "scope": "announcement"
+      },
+      "level": "重要动态"
+    },
+    {
+      "id": "eternal-beauty-interim-results-20261124",
+      "category": "Target Group",
+      "title": "颖通中期收入增7.6%，品牌组合扩至82个、自营门店增至14家",
+      "publishedAt": "2026-11-24",
+      "eventAt": "2026-11-24",
+      "firstDisclosedAt": "2026-11-24",
+      "summary": "颖通截至9月30日的六个月收入11.06亿元，同比增长7.6%；期内利润1.25亿元，下降6.5%，剔除非经常项目后利润增长13.8%。外部品牌增至82个，自营拾氛气盒门店增至14家。",
+      "industryImpact": [
+        "品牌分销：代理品牌组合与自营零售同步扩张，增长不只来自线上运营。法定利润下降、调整后利润增长，显示非经常项目影响较大，两种利润口径不宜混用。"
+      ],
+      "score": 74,
+      "sourceMode": "official_disclosure",
+      "disclosureVerification": {
+        "publisherIdentityVerified": true,
+        "disclosureDateVerified": true,
+        "scope": "announcement",
+        "bodyRead": true
+      },
+      "sources": [
+        {
+          "name": "颖通控股｜2026年9月止六个月中期业绩原始公告",
+          "kind": "official",
+          "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1124/2026112401385.pdf"
+        }
+      ],
+      "level": "重要动态"
+    },
+    {
+      "id": "zhongchong-wet-food-project-delay-20261128",
+      "category": "宠物保健",
+      "title": "中宠4万吨湿粮项目延期两年，现有产能将承接近期需求",
+      "publishedAt": "2026-11-28",
+      "eventAt": "2026-11-27",
+      "materialNewProgressAt": "2026-11-27",
+      "summary": "中宠11月28日公告，将年产4万吨新型宠物湿粮项目预计可使用日期由2026年11月延至2028年11月，项目尚未开工。公司称现有产能升级后可承接近期需求，募集资金用途、实施主体和投资规模不变。",
+      "industryImpact": [
+        "宠物湿粮供给：4万吨新增产能推迟释放，现有供给并未被削减。公司将资源更多投向国内自主品牌和干粮主粮业务；单一项目延期不足以说明整个湿粮市场转弱。"
+      ],
+      "score": 72,
+      "sourceMode": "official_disclosure",
+      "disclosureVerification": {
+        "publisherIdentityVerified": true,
+        "disclosureDateVerified": true,
+        "scope": "announcement",
+        "bodyRead": true
+      },
+      "sources": [
+        {
+          "name": "中宠股份｜部分募集资金投资项目延期公告（新浪完整镜像）",
+          "kind": "official",
+          "url": "https://vip.stock.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?id=12727739&stockid=002891"
+        }
+      ],
+      "level": "重要动态"
+    }
+  ]
+},
+{
+  "id": "2026-11-22",
+  "dateRange": "2026.11.16—2026.11.22",
+  "updatedAt": "2026-11-23",
+  "items": [
+    {
+      "id": "shiseido-aupres-sale-20261117",
+      "category": "Target Group",
+      "title": "资生堂签约出售欧珀莱运营主体全部股权，保留过渡研发与供货支持",
+      "publishedAt": "2026-11-17",
+      "eventAt": "2026-11-17",
+      "firstDisclosedAt": "2026-11-17",
+      "summary": "资生堂签约将欧珀莱运营主体资生堂丽源100%股权转让给IDG资本主导的财团，包含北京工厂及生产设备；价格未披露，预计2026年四季度至2027年一季度交割，仍待监管批准等条件满足。",
+      "industryImpact": [
+        "护肤品牌经营（分析）：欧珀莱将转向独立品牌经营，品牌、制造与数字化投入的资源配置可能调整；尚未披露渠道代理合同变化。",
+        "过渡安排：资生堂承诺一定期限内支持新品开发、技术及原料和部分产品供给，不等于立即停止合作。"
+      ],
+      "score": 84,
+      "sourceMode": "official_disclosure",
+      "disclosureVerification": {
+        "publisherIdentityVerified": true,
+        "disclosureDateVerified": true,
+        "bodyRead": true,
+        "scope": "announcement"
+      },
+      "level": "重要动态",
+      "sources": [
+        {
+          "name": "资生堂｜中国子公司股权转让公告",
+          "kind": "official",
+          "url": "https://corp.shiseido.com/jp/news/detail.html?n=00000000004248",
+          "sourceChain": "shiseido-official"
+        }
+      ]
+    },
+    {
+      "id": "kuaishou-q3-marketing-20261119",
+      "category": "电商AI",
+      "title": "快手电商营销承压，三季度线上营销收入下降11.1%",
+      "publishedAt": "2026-11-19",
+      "eventAt": "2026-07-01/2026-09-30",
+      "firstDisclosedAt": "2026-11-19",
+      "summary": "快手三季度线上营销收入179亿元，同比下降11.1%，公司归因于消费环境与电商竞争导致营销消耗下降。同期新开品牌店铺数同比增长超过50%，净成交ROI产品的电商营销消耗渗透率升至34.7%，较二季度提高6.7个百分点。",
+      "industryImpact": [
+        "投放经营（分析）：品牌供给扩张与平台营销承压并存，品牌店铺增加不等于广告需求普遍回暖。净成交ROI产品渗透加深，投放评价更重视扣除退货后的成交。",
+        "服务交付：公司披露三季度UAX已升级为多Agent协同，可诊断账户问题并联动投放能力；未披露普遍适用的ROI增幅。"
+      ],
+      "score": 83,
+      "sourceMode": "official_disclosure",
+      "disclosureVerification": {
+        "publisherIdentityVerified": true,
+        "disclosureDateVerified": true,
+        "scope": "announcement"
+      },
+      "level": "重要动态",
+      "sources": [
+        {
+          "name": "快手科技｜第三季度业绩公告",
+          "kind": "official",
+          "url": "https://kuaishou.gcs-web.com/zh-hant/news-releases/news-release-details/kuaishoukejifabu2026niandisanjiduweijingshenhecaiwuyeji",
+          "sourceChain": "kuaishou-2026q3-official"
+        }
+      ]
+    },
+    {
+      "id": "beauty-october-retail-nbs-2026",
+      "category": "美妆",
+      "title": "10月化妆品零售增长2.8%，前十月累计增长5.6%",
+      "publishedAt": "2026-11-16",
+      "eventAt": "2026-11-16",
+      "firstDisclosedAt": "2026-11-16",
+      "summary": "国家统计局公布：10月限额以上单位化妆品类零售额546亿元，同比增长2.8%；1—10月累计4025亿元，增长5.6%。同期社会消费品零售总额分别增长0.4%和1.0%。上述均为未扣除价格因素的名义增速。",
+      "industryImpact": [
+        "美妆需求：化妆品零售增速高于同期社零整体，但该统计没有拆分护肤、彩妆和具体平台。",
+        "经营口径：限额以上单位并不覆盖所有美妆消费；官方同比按可比统计范围计算，不能直接用两年已公布金额反推或替代官方增速。"
+      ],
+      "score": 81,
+      "sourceMode": "official_disclosure",
+      "disclosureVerification": {
+        "publisherIdentityVerified": true,
+        "disclosureDateVerified": true,
+        "scope": "announcement"
+      },
+      "level": "重要动态",
+      "sources": [
+        {
+          "name": "国家统计局｜10月社零原始数据",
+          "kind": "official",
+          "url": "https://www.stats.gov.cn/sj/zxfbhjd/202611/t20261116_1965839.html"
+        }
+      ]
+    },
+    {
+      "id": "qwen4-max-production-20261116",
+      "category": "电商AI",
+      "title": "Qwen4-Max正式发布，百万上下文模型开放API",
+      "publishedAt": "2026-11-16",
+      "eventAt": "2026-11-16",
+      "firstDisclosedAt": "2026-11-16",
+      "summary": "阿里发布Qwen4-Max正式版，支持原生视觉与100万token上下文，已在QwenCloud通过Token Plan及API提供，并接入QwenWork、QwenStudio。官方称内部Work360测试中，较Qwen3.8-Max，高强度推理的token用量减少35%、平均单任务成本下降约六成；不是电商实际降本结果。",
+      "industryImpact": [
+        "经营工具（推断）：长文档、图表理解及多步骤工具调用，可支持跨报表核对和运营工具开发；是否能读取商家后台仍取决于具体接口与授权。",
+        "版本边界：本次是正式模型与开放路径，不等于淘宝天猫自动经营权限开放，也不能把内部测试成本降幅套用到业务流程。"
+      ],
+      "score": 80,
+      "sourceMode": "official_disclosure",
+      "disclosureVerification": {
+        "publisherIdentityVerified": true,
+        "disclosureDateVerified": true,
+        "scope": "announcement"
+      },
+      "level": "重要动态",
+      "sources": [
+        {
+          "name": "阿里巴巴集团｜Qwen4-Max正式版公告",
+          "kind": "official",
+          "url": "https://www.alibabagroup.com/zh-HK/document-2060139246777270272",
+          "sourceChain": "alibaba-qwen4-official"
+        }
+      ]
+    },
+    {
+      "id": "nidc-special-cosmetics-change-effective-20261120",
+      "category": "护肤",
+      "title": "特殊化妆品变更新规施行，重大和中等变更审评缩至60、45个工作日",
+      "publishedAt": "2026-11-09",
+      "effectiveAt": "2026-11-20",
+      "dateNote": "本周实施，公告发布于11月9日",
+      "summary": "11月9日公布的特殊化妆品变更办法，适用于11月20日起受理的申请：重大、中等变更技术审评时限由90个工作日分别缩至60、45个工作日；不涉及质量安全的微小变更由注册人自行维护。",
+      "industryImpact": [
+        "防晒、美白及防脱染烫：变更排期按风险分级；生产工艺简述变更如涉及安全评估或功效评价资料调整，应申请重大变更。",
+        "申报衔接：重大与中等变更合报按60个工作日审评；存在其他在审申请时，不能同步自行维护微小变更。"
+      ],
+      "score": 79,
+      "sourceMode": "official_disclosure",
+      "disclosureVerification": {
+        "publisherIdentityVerified": true,
+        "disclosureDateVerified": true,
+        "scope": "announcement"
+      },
+      "eventType": "policy",
+      "implementationEvidence": [
+        {
+          "type": "regulatorInterpretation",
+          "sourceUrl": "https://www.nidc.org.cn/directory/web/nifdc/xxgk/zcfg/zcjd/202611091043412278419.html",
+          "summary": "官方问答明确分类、同步申请限制与安评/功效资料触发边界。"
+        }
+      ],
+      "level": "重要动态",
+      "sources": [
+        {
+          "name": "中检院｜通知原文",
+          "kind": "official",
+          "url": "https://www.nidc.org.cn/bshff/hzhpjssp/hzpsptzgg/202611091043412278418.html"
+        },
+        {
+          "name": "中检院｜配套实施问答",
+          "kind": "official",
+          "url": "https://www.nidc.org.cn/directory/web/nifdc/xxgk/zcfg/zcjd/202611091043412278419.html"
+        }
+      ]
+    },
+    {
+      "id": "unilever-china-accountability-20261118",
+      "category": "Target Group",
+      "title": "联合利华扩大中国负责人权责，陈戈将统管全品类损益",
+      "publishedAt": "2026-11-19",
+      "eventAt": "2026-11-18",
+      "firstDisclosedAt": "2026-11-19",
+      "summary": "联合利华向媒体确认，陈戈将任大中华区总经理，统管中国市场所有品类的损益，不再仅负责美妆与健康业务。任命预计2027年1月生效，属于此前全球架构调整在中国的具体落地。",
+      "industryImpact": [
+        "品牌服务（分析）：美妆、个护与家清的本地经营责任进一步集中，跨品类资源协调可能增强；不能据此推断服务商名单或预算已调整。"
+      ],
+      "score": 78,
+      "level": "重要动态",
+      "sources": [
+        {
+          "name": "新京报｜郭铁向公司核实",
+          "kind": "independent",
+          "url": "https://www.bjnews.com.cn/detail/1795072564168661.html",
+          "sourceChain": "bjnews-guotie-own-company-confirmation"
+        },
+        {
+          "name": "21世纪经济报道｜万倩倩向公司核实",
+          "kind": "independent",
+          "url": "https://m.21jingji.com/article/20261119/herald/08eb7eeeb1fe7c48be9e47da278adfad_zaker.html",
+          "sourceChain": "21jingji-wanqianqian-own-company-confirmation"
+        },
+        {
+          "name": "经济观察报｜罗文利向公司核实（新浪载）",
+          "kind": "independent",
+          "url": "https://t.cj.sina.com.cn/articles/view/1641561812/61d83ed402701fnds?finpagefr=p_104",
+          "sourceChain": "eeo-luowenli-own-company-confirmation"
+        }
+      ]
+    },
+    {
+      "id": "workbuddy-adp-connector-20261120",
+      "category": "电商AI",
+      "title": "WorkBuddy接入腾讯云ADP，售后Agent可在对话中搭建与发布",
+      "publishedAt": "2026-11-20",
+      "eventAt": "2026-11-20",
+      "firstDisclosedAt": "2026-11-20",
+      "summary": "腾讯云ADP宣布官方连接器上线WorkBuddy 4.24.0及以上版本，可在对话中创建智能体、导入知识库、测试与发布，并接入企业微信群。官方以电商大促售后管家演示，要求配置密钥授权，开发草稿与线上版本分离，发布前可预览变更。",
+      "industryImpact": [
+        "客服交付（分析）：售后规则、知识库与企微问答的搭建维护可衔接到同一工作台，服务商交付延伸至知识更新、测试和版本管理。",
+        "权限边界：示例用于政策答疑与Agent管理，不代表已经获得电商平台退款、赔付或改订单权限；未披露客户规模或普遍提效。"
+      ],
+      "score": 78,
+      "sourceMode": "official_disclosure",
+      "disclosureVerification": {
+        "publisherIdentityVerified": true,
+        "disclosureDateVerified": true,
+        "scope": "announcement"
+      },
+      "level": "重要动态",
+      "sources": [
+        {
+          "name": "腾讯云ADP｜WorkBuddy连接器发布与操作示例",
+          "kind": "official",
+          "url": "https://adp.tencent.com/zh/blog/workbuddy-tencent-cloud-adp-agent",
+          "sourceChain": "tencent-adp-connector-official"
+        }
+      ]
+    },
+    {
+      "id": "nanhe-pet-food-ecommerce-index-20261122",
+      "category": "宠物保健",
+      "title": "南和宠粮电商上半年增长14.9%，产区拟对接北京商超直供",
+      "publishedAt": "2026-11-22",
+      "eventAt": "2026-11-22",
+      "firstDisclosedAt": "2026-11-22",
+      "summary": "新华指数11月22日发布的报告显示，上半年南和宠物食品网上零售额5.4亿元，同比增长14.9%，增速高于全国平均水平1.5个百分点。北京超市供应企业协会表示，将组织采购团队与南和企业常态化对接，推动产地向会员商超门店直接供货。",
+      "industryImpact": [
+        "宠粮供给：报告显示20—40元单品销售额占比接近四成，热销以全阶段通用主粮为主；这些结论限于南和产区，不代表全国消费结构。",
+        "渠道协同（分析）：计划中的产地直供将选品、追溯和持续供货能力放到同一采购环节；目前披露的是对接安排，未披露成交额或新增门店数量。"
+      ],
+      "score": 73,
+      "sourceMode": "official_disclosure",
+      "disclosureVerification": {
+        "publisherIdentityVerified": true,
+        "disclosureDateVerified": true,
+        "scope": "announcement"
+      },
+      "level": "重要动态",
+      "sources": [
+        {
+          "name": "新华指数｜南和宠物食品系列指数发布",
+          "kind": "official",
+          "url": "https://www.cnfin.com/zs-lb/detail/20261122/4498715_1.html"
+        }
+      ]
+    },
+    {
+      "id": "cosrx-australia-kmart-target-20261120",
+      "category": "护肤",
+      "title": "COSRX拟进入澳洲约480家Kmart及Target门店，零售网络目标约2000家",
+      "publishedAt": "2026-11-20",
+      "firstDisclosedAt": "2026-11-20",
+      "summary": "COSRX于11月20日披露，计划将护肤产品铺入澳大利亚约480家Kmart和Target门店，部分产品预计从11月中旬起陆续上架；叠加既有渠道，整体零售网络目标约2000家。具体门店与产品供给依各店进度而异，并非已全部完成铺货。",
+      "industryImpact": [
+        "护肤出海：此次铺货计划将进一步拓展澳洲大众零售渠道，扩大专业美妆店以外的分销覆盖。",
+        "经营边界（分析）：广覆盖可增加消费者日常购买触点，但公司没有披露新增销售额或单店收益，不能据此断言增长已经兑现。"
+      ],
+      "score": 67,
+      "sourceMode": "official_disclosure",
+      "disclosureVerification": {
+        "publisherIdentityVerified": true,
+        "disclosureDateVerified": true,
+        "scope": "announcement"
+      },
+      "level": "重要动态",
+      "sources": [
+        {
+          "name": "COSRX｜11月20日署名公告",
+          "kind": "official",
+          "url": "https://www.prnewswire.com/apac/news-releases/cosrx-drives-mainstream-k-beauty-growth-targeting-2-000-australian-stores-302946780.html"
+        }
+      ]
+    }
+  ]
+},
+{
   "id": "2026-11-15",
   "dateRange": "2026.11.09—2026.11.15",
   "updatedAt": "2026-11-16",
