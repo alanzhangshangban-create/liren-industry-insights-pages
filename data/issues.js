@@ -1,5 +1,310 @@
 export const issues = [
 {
+  "id": "2026-12-06",
+  "dateRange": "2026.11.30—2026.12.06",
+  "updatedAt": "2026-12-07",
+  "items": [
+    {
+      "id": "clariant-ashland-acquisition-20261130",
+      "category": "美妆",
+      "title": "科莱恩拟收购Ashland，交易企业价值约47亿美元",
+      "publishedAt": "2026-11-30",
+      "summary": "科莱恩宣布以每股74美元现金收购Ashland全部股权，交易对应企业价值约47亿美元。预计2027年底前后完成，仍待股东及监管批准；涉及化妆品、个人护理、医药等原料业务。",
+      "industryImpact": [
+        "美妆原料（分析）：整合将扩大两家企业的原料与配方服务组合，可能改变品牌和OEM的供应商合作接口；目前没有原料涨价或已实现降本的证据。"
+      ],
+      "score": 89,
+      "sourceMode": "official_disclosure",
+      "disclosureVerification": {
+        "publisherIdentityVerified": true,
+        "disclosureDateVerified": true,
+        "scope": "announcement",
+        "bodyRead": true
+      },
+      "sources": [
+        {
+          "name": "科莱恩交易公告",
+          "kind": "official",
+          "url": "https://www.clariant.com/en/corporate/news/2026/11/clariant-to-become-a-global-consumer-solutions-leader-through-the-acquisition-of-ashland-and-the-div"
+        }
+      ],
+      "level": "重大变化",
+      "firstDisclosedAt": "2026-11-30"
+    },
+    {
+      "id": "shiseido-shanghai-production-end-20261204",
+      "category": "Target Group",
+      "title": "资生堂拟于12月底停止上海工厂生产，部分产品转由中国OEM承接",
+      "publishedAt": "2026-12-04",
+      "summary": "资生堂宣布，上海工厂生产将主要转至集团其他工厂，部分产品交由中国OEM；计划12月底停产。中国创新中心仍拟在上海迁址，预计2027年下半年启用新址。",
+      "industryImpact": [
+        "护肤与彩妆（分析）：此次调整涉及中国市场产品的生产衔接，可能改变供货批次、交期及OEM合作安排；公告未披露断供，也不代表退出中国。"
+      ],
+      "score": 87,
+      "sourceMode": "official_disclosure",
+      "disclosureVerification": {
+        "publisherIdentityVerified": true,
+        "disclosureDateVerified": true,
+        "scope": "announcement",
+        "bodyRead": true
+      },
+      "sources": [
+        {
+          "name": "资生堂官方公告",
+          "kind": "official",
+          "url": "https://corp.shiseido.com/jp/ir/pdf/ir20261204_320.pdf"
+        }
+      ],
+      "level": "重大变化",
+      "eventAt": "2026-12-04"
+    },
+    {
+      "id": "gacc-cosmetics-284-effective-20261201",
+      "category": "美妆",
+      "title": "化妆品进出口新规12月1日施行，申报与追溯流程调整",
+      "publishedAt": "2026-05-06",
+      "summary": "海关总署第284号令及配套公告于12月1日施行。进口化妆品注册／备案信息实行电子比对，检验原则上在申报目的地进行；配套明确报关单填写及进口、销售记录要求。",
+      "industryImpact": [
+        "进口经营（分析）：产品注册备案号、批次、存放地点与销售去向需要在申报和台账中衔接。取消旧收货人备案规定，不等于取消产品注册备案；跨境电商零售进口另按有关规定执行。"
+      ],
+      "score": 85,
+      "sourceMode": "official_disclosure",
+      "disclosureVerification": {
+        "publisherIdentityVerified": true,
+        "disclosureDateVerified": true,
+        "scope": "announcement",
+        "bodyRead": true
+      },
+      "sources": [
+        {
+          "name": "海关总署第284号令",
+          "kind": "official",
+          "url": "https://www.singlewindow.cn/fs/STADOCROOT/31/EA/49/0C6D02129200CF030D96AD6073.pdf"
+        },
+        {
+          "name": "第61号配套公告（商务部转载）",
+          "kind": "official",
+          "url": "https://www.mofcom.gov.cn/zcfb/zgdwjjmywg/art/2026/art_92b0c9198e914f0cb0aad2af4e8b8630.html"
+        }
+      ],
+      "level": "重大变化",
+      "effectiveAt": "2026-12-01",
+      "eventType": "policy",
+      "implementationEvidence": [
+        {
+          "type": "regulatorInterpretation",
+          "sourceUrl": "https://www.mofcom.gov.cn/zcfb/zgdwjjmywg/art/2026/art_92b0c9198e914f0cb0aad2af4e8b8630.html",
+          "summary": "明确许可证代码526、样品申报材料、进口记录字段和12月1日实施。"
+        }
+      ]
+    },
+    {
+      "id": "hainan-dutyfree-cosmetics-procedure-20261204",
+      "category": "美妆",
+      "title": "海南公布免税化妆品试点流程，符合条件可减免部分上市资料",
+      "publishedAt": "2026-12-04",
+      "summary": "海南明确：2027年1月1日起试点两年，限海南口岸进口、离岛免税店销售的化妆品，境内责任人须在海南注册。分别满足相应条件时，可减免生产国上市证明及微生物、理化检验报告；普通化妆品合格备案资料提交后3个工作日内公示。",
+      "industryImpact": [
+        "免税渠道（分析）：资料减免和专门备案通道可能缩短新品进入海南免税渠道的准备周期，但仍须遴选、安全评估及溯源码管理，不能外推至全国零售或普通电商。"
+      ],
+      "score": 82,
+      "sourceMode": "official_disclosure",
+      "disclosureVerification": {
+        "publisherIdentityVerified": true,
+        "disclosureDateVerified": true,
+        "scope": "announcement",
+        "bodyRead": true
+      },
+      "sources": [
+        {
+          "name": "海南药监局实施公告",
+          "kind": "official",
+          "url": "https://amr.hainan.gov.cn/himpa/xxgk/gsgg/hzpgg/202612/t20261204_4190780.html"
+        },
+        {
+          "name": "国家药监局试点公告（查验中心转载）",
+          "kind": "official",
+          "url": "https://www.cfdi.org.cn/cfdi/resource/newsmobile/17010.html"
+        }
+      ],
+      "level": "重要动态",
+      "eventAt": "2026-12-03",
+      "materialNewProgressAt": "2026-12-04",
+      "effectiveAt": "2027-01-01",
+      "eventType": "policy",
+      "implementationEvidence": [
+        {
+          "type": "regulatorInterpretation",
+          "sourceUrl": "https://amr.hainan.gov.cn/himpa/xxgk/gsgg/hzpgg/202612/t20261204_4190780.html",
+          "summary": "省级实施安排明确企业遴选、资料提交、普通备案公示时限与渠道监管。"
+        }
+      ]
+    },
+    {
+      "id": "nestle-vms-sale-completed-20261202",
+      "category": "Target Group",
+      "title": "雀巢完成大众维生素及补充剂业务出售，交易额10亿美元",
+      "publishedAt": "2026-12-02",
+      "summary": "雀巢宣布，已获必要监管批准，完成向Yellow Wood Partners出售大众维生素、矿物质及补充剂业务，交易金额10亿美元。该交易由此前签约进入正式交割阶段。",
+      "industryImpact": [
+        "集团组合（分析）：相关业务进入所有权和运营交接阶段；公告未披露中国渠道、代理合同或产品供应的具体变化，不能等同于雀巢退出全部营养业务。"
+      ],
+      "score": 82,
+      "sourceMode": "official_disclosure",
+      "disclosureVerification": {
+        "publisherIdentityVerified": true,
+        "disclosureDateVerified": true,
+        "scope": "announcement",
+        "bodyRead": true
+      },
+      "sources": [
+        {
+          "name": "雀巢交割完成公告",
+          "kind": "official",
+          "url": "https://www.nestle.com/media/pressreleases/allpressreleases/closes-sale-mainstream-vitamins-minerals-supplements-business"
+        }
+      ],
+      "level": "重要动态",
+      "eventAt": "2026-12-02",
+      "materialNewProgressAt": "2026-12-02"
+    },
+    {
+      "id": "linqingxuan-yierrun-acquisition-20261202",
+      "category": "护肤",
+      "title": "林清轩拟收购咿儿润51%股权，拓展婴童护肤",
+      "publishedAt": "2026-12-02",
+      "summary": "林清轩公告，近期已签协议，拟收购咿儿润运营主体上海怡而润51%股权，金额未披露。公司称已启动品牌整合，采购、仓配、客服及数字化后台可向目标品牌复用；交易尚未宣布交割。",
+      "industryImpact": [
+        "婴童护肤（分析）：品牌组合由成人护肤延伸至婴童人群，新增渠道、产品与共享后台的整合工作；协同收入和利润尚未验证。"
+      ],
+      "score": 80,
+      "sourceMode": "official_disclosure",
+      "disclosureVerification": {
+        "publisherIdentityVerified": true,
+        "disclosureDateVerified": true,
+        "scope": "announcement",
+        "bodyRead": true
+      },
+      "sources": [
+        {
+          "name": "林清轩公告原件（官网IR挂载）",
+          "kind": "official",
+          "url": "https://manager.wisdomir.com/files/774/2026/1202/20261202194501_59421436_tc.pdf"
+        },
+        {
+          "name": "华夏时报采访（东方财富转载）",
+          "kind": "independent",
+          "sourceChain": "huaxia-own-interview-20261204",
+          "url": "https://finance.eastmoney.com/a/202612043947880870.html"
+        }
+      ],
+      "level": "重要动态",
+      "firstDisclosedAt": "2026-12-02"
+    },
+    {
+      "id": "nmpa-113-dyes-20261201",
+      "category": "洗护",
+      "title": "三种着色剂获准用于染发，驱蚊酯禁用另设过渡期",
+      "publishedAt": "2026-12-01",
+      "summary": "12月1日公开的国家药监局第113号公告，将酸性黄23号、酸性蓝9号、碱性紫2号纳入准用染发剂目录，相关标准自发布日起实施。驱蚊酯禁用条款则于2028年12月1日实施。",
+      "industryImpact": [
+        "染发配方（分析）：原本仅按着色剂管理的三种原料增加染发用途，扩大合规配方选择，但仍须满足技术条件及产品注册要求；驱蚊产品不能以化妆品功效宣称替代相应管理。"
+      ],
+      "score": 80,
+      "sourceMode": "official_disclosure",
+      "disclosureVerification": {
+        "publisherIdentityVerified": true,
+        "disclosureDateVerified": true,
+        "scope": "announcement",
+        "bodyRead": true
+      },
+      "sources": [
+        {
+          "name": "第113号公告（上海药监局转载）",
+          "kind": "official",
+          "url": "https://yjj.sh.gov.cn/qtgzwj/20261201/0ff5375f77b049328f356de56fec0852.html"
+        },
+        {
+          "name": "中检院实施问答（上海药监局转载）",
+          "kind": "official",
+          "url": "https://yjj.sh.gov.cn/zcjd/20261201/4de77e0c4ff645908a89429202313b74.html"
+        }
+      ],
+      "level": "重要动态",
+      "eventAt": "2026-11-29",
+      "eventType": "standard",
+      "implementationEvidence": [
+        {
+          "type": "regulatorInterpretation",
+          "sourceUrl": "https://yjj.sh.gov.cn/zcjd/20261201/4de77e0c4ff645908a89429202313b74.html",
+          "summary": "解释三种原料新增染发用途及驱蚊产品与化妆品的监管边界。"
+        }
+      ],
+      "firstDisclosedAt": "2026-12-01"
+    },
+    {
+      "id": "qwen4-open-35b-a3b-20261204",
+      "category": "电商AI",
+      "title": "千问开放Qwen4-35B-A3B权重，支持百万级上下文与多模态输入",
+      "publishedAt": "2026-12-04",
+      "summary": "千问发布Qwen4-35B-A3B开放权重模型，采用Apache 2.0许可，支持文本、图像、视频输入和约百万token上下文，Hugging Face同步提供部署适配。与此前的Qwen4-Max API版本不同，本次提供可自行部署的权重。",
+      "industryImpact": [
+        "运营工具（分析）：服务商自建商品资料分析、客服知识库及报表处理工具有了新的模型选项；跨系统执行仍取决于接口、权限和业务测试，不能直接将模型评测换算为经营提效。"
+      ],
+      "score": 80,
+      "sourceMode": "official_disclosure",
+      "disclosureVerification": {
+        "publisherIdentityVerified": true,
+        "disclosureDateVerified": true,
+        "scope": "announcement",
+        "bodyRead": true
+      },
+      "sources": [
+        {
+          "name": "Qwen官方模型卡",
+          "kind": "official",
+          "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B"
+        },
+        {
+          "name": "Hugging Face与Qwen联合适配发布",
+          "kind": "official",
+          "url": "https://huggingface.co/blog/qwen4"
+        }
+      ],
+      "level": "重要动态",
+      "firstDisclosedAt": "2026-12-04"
+    },
+    {
+      "id": "kao-china-apac-management-20261201",
+      "category": "Target Group",
+      "title": "花王调整亚太及中国管理职责，2027年1月起生效",
+      "publishedAt": "2026-12-01",
+      "effectiveAt": "2027-01-01",
+      "firstDisclosedAt": "2026-12-01",
+      "summary": "花王公布管理层调整：长谷川尚一将由东盟负责人转任消费品亚太负责人，兼任花王（中国）投资、上海花王董事长兼总经理；内山智子将掌管Beauty Care事业总部，保留化妆品业务及佳丽宝相关职务。调整于2027年1月1日生效。",
+      "industryImpact": [
+        "美妆与个护（分析）：中国经营主体和亚太业务的管理接口将调整，品牌合作与业务沟通可能需要重新衔接；公告未披露渠道政策、代理合同或资源投入的变化。"
+      ],
+      "score": 78,
+      "level": "重要动态",
+      "sourceMode": "official_disclosure",
+      "disclosureVerification": {
+        "publisherIdentityVerified": true,
+        "disclosureDateVerified": true,
+        "scope": "announcement",
+        "bodyRead": true
+      },
+      "sources": [
+        {
+          "name": "花王管理层调整公告",
+          "kind": "official",
+          "url": "https://www.kao.com/content/dam/sites/kao/www-kao-com/jp/ja/corporate/news/2026/pdf/20261201-001-01.pdf"
+        }
+      ]
+    }
+  ]
+},
+{
   "id": "2026-11-29",
   "dateRange": "2026.11.23—2026.11.29",
   "updatedAt": "2026-11-30",
