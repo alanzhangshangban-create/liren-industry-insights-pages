@@ -3,7 +3,52 @@ export const issues = [
   "id": "2026-12-13",
   "dateRange": "2026.12.07—2026.12.13",
   "updatedAt": "2026-12-14",
+  "revisedAt": "2026-12-14",
   "items": [
+    {
+      "id": "openai-gpt63-astra-20261211",
+      "category": "电商AI",
+      "title": "GPT-6.3 Astra强化跨报表分析，首次直接识别视频中的声音与动作",
+      "publishedAt": "2026-12-11",
+      "firstDisclosedAt": "2026-12-11",
+      "summary": "OpenAI称，GPT-6.3 Astra更善于从多份财务资料中识别业绩变化因素。标准速度下，Plus、Pro及符合条件的Business用户使用该模型的套餐内可用量约为6.2 Astra的3倍，套餐总额度不变。中国大陆仍未列入ChatGPT和OpenAI API官方支持地区。",
+      "industryImpact": [
+        "经营复盘：成交额上涨、利润却下滑时，可对照销售、退款、成本和投放明细，拆分折扣、商品结构和费用变化对利润的影响。",
+        "直播回放初筛：可将主播口播与同一时刻的商品卡对照，标出到手价、规格或用券条件不一致的片段。小字和短镜头仍需人工回看。",
+        "多店对账：借助Codex的持续模式，可在一次任务中反复核对订单、退款和跨期结算，列出仍有差额的订单。Responses API也在测试该模式。"
+      ],
+      "score": 85,
+      "sourceMode": "official_disclosure",
+      "disclosureVerification": {
+        "publisherIdentityVerified": true,
+        "disclosureDateVerified": true,
+        "scope": "announcement",
+        "bodyRead": true
+      },
+      "sources": [
+        {
+          "name": "OpenAI｜6.3发布说明",
+          "kind": "official",
+          "url": "https://openai.com/index/introducing-gpt-6-3-astra/"
+        },
+        {
+          "kind": "official",
+          "name": "OpenAI｜适用套餐与用量",
+          "url": "https://help.openai.com/en/articles/20001354-choosing-a-model-in-chatgpt"
+        },
+        {
+          "kind": "official",
+          "name": "ChatGPT｜音视频功能范围",
+          "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes"
+        },
+        {
+          "kind": "official",
+          "name": "OpenAI｜支持地区",
+          "url": "https://help.openai.com/zh-hans-cn/articles/7947663-chatgpt-and-openai-api-supported-countries-and-territories"
+        }
+      ],
+      "level": "重大变化"
+    },
     {
       "id": "douyin-cps-access-renewal-20261208",
       "category": "电商AI",
@@ -140,38 +185,6 @@ export const issues = [
           "name": "雀巢事件问答及更新",
           "url": "https://www.nestle.com/ask-nestle/our-company/answers/cyber-security-incident",
           "kind": "official"
-        }
-      ],
-      "level": "重要动态"
-    },
-    {
-      "id": "openai-gpt63-astra-20261211",
-      "category": "电商AI",
-      "title": "OpenAI发布GPT-6.3 Astra，扩展长时任务与原生音视频能力",
-      "publishedAt": "2026-12-11",
-      "firstDisclosedAt": "2026-12-11",
-      "summary": "OpenAI推出GPT-6.3 Astra，面向ChatGPT、Codex及API。官方称模型可直接处理声音与视频动态，减少只靠转写和抽帧的遗漏；Codex与Responses API的持续模式支持更长的多步骤任务，表现未经独立实测。",
-      "industryImpact": [
-        "直播与报表（分析）：音视频能力可用于同步分析直播回放的讲解、语气与动作；持续模式为跨文件对账和报告串联提供工具基础，国内平台接入及实际提效仍待验证。"
-      ],
-      "score": 79,
-      "sourceMode": "official_disclosure",
-      "disclosureVerification": {
-        "publisherIdentityVerified": true,
-        "disclosureDateVerified": true,
-        "scope": "announcement",
-        "bodyRead": true
-      },
-      "sources": [
-        {
-          "name": "OpenAI：Introducing GPT-6.3 Astra",
-          "kind": "official",
-          "url": "https://openai.com/index/introducing-gpt-6-3-astra/"
-        },
-        {
-          "name": "OpenAI模型发布记录（12月11日）",
-          "kind": "official",
-          "url": "https://help.openai.com/en/articles/9624314-model-release-notes"
         }
       ],
       "level": "重要动态"
