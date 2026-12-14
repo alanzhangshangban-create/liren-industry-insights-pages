@@ -1,5 +1,266 @@
 export const issues = [
 {
+  "id": "2026-12-13",
+  "dateRange": "2026.12.07—2026.12.13",
+  "updatedAt": "2026-12-14",
+  "items": [
+    {
+      "id": "douyin-cps-access-renewal-20261208",
+      "category": "电商AI",
+      "title": "抖音更新CPS准入规则，新增入驻时长与续约率要求",
+      "publishedAt": "2026-12-08",
+      "materialNewProgressAt": "2026-12-08",
+      "eventType": "policy",
+      "summary": "抖音更新服务商CPS准入规则，要求入驻代运营类目超过365天，近6个月T+30续约率高于平台当期要求。该续约率指商家终止合作后30天内再次合作的比例，并非一般客户留存率。",
+      "industryImpact": [
+        "服务商合作（分析）：计佣能力准入增加经营年限与客户续约门槛，新入驻服务商及续约表现不足的团队可能无法开通；实际资格仍以平台审核为准。"
+      ],
+      "score": 85,
+      "sourceMode": "official_disclosure",
+      "disclosureVerification": {
+        "publisherIdentityVerified": true,
+        "disclosureDateVerified": true,
+        "scope": "announcement",
+        "bodyRead": true
+      },
+      "sources": [
+        {
+          "name": "抖音电商学习中心：结算金额分成能力管理规则",
+          "kind": "official",
+          "url": "https://school.jinritemai.com/doudian/web/article/aJetK9ZH8o3g"
+        },
+        {
+          "name": "亿邦动力：CPS准入及续约率变化解读",
+          "kind": "independent",
+          "url": "https://www.ebrun.com/20261208/728022.shtml"
+        }
+      ],
+      "level": "重大变化",
+      "implementationEvidence": [
+        {
+          "type": "professionalImplementation",
+          "sourceUrl": "https://www.ebrun.com/20261208/728022.shtml",
+          "summary": "12月8日报道对照新增入驻时长和续约率门槛，解释指定短视频及全店分成适用边界。"
+        }
+      ]
+    },
+    {
+      "id": "weixin-shop-content-grading-effective-20261208",
+      "category": "电商AI",
+      "title": "微信小店内容等级规则生效，近30天直播质量影响经营权益",
+      "publishedAt": "2026-12-01",
+      "effectiveAt": "2026-12-08",
+      "eventType": "policy",
+      "summary": "微信小店带货者内容等级规则12月8日生效，按近30天有效直播的画面、信息密度、讲解和互动评估，并对更长、更新的直播加权。规则明确内容等级将与星级、活动、流量及工具门槛衔接，具体依各场景规则执行。",
+      "industryImpact": [
+        "直播经营（分析）：直播质量被纳入持续评价，经营权益将不只看成交规模；品牌自播和代播的画面、商品讲解与互动质量，对活动及工具准入的重要性上升。"
+      ],
+      "score": 84,
+      "sourceMode": "official_disclosure",
+      "disclosureVerification": {
+        "publisherIdentityVerified": true,
+        "disclosureDateVerified": true,
+        "scope": "announcement",
+        "bodyRead": true
+      },
+      "sources": [
+        {
+          "name": "微信小店：带货者内容等级管理规则",
+          "kind": "official",
+          "url": "https://store.weixin.qq.com/chengzhang/article/wiki?category_key=growth_center_rule_for_finder&docid=10427&nonce=55b386eb8968744c"
+        },
+        {
+          "name": "亿邦动力：内容等级规则实施解读",
+          "kind": "independent",
+          "url": "https://www.ebrun.com/20261209/728183.shtml"
+        }
+      ],
+      "level": "重要动态",
+      "implementationEvidence": [
+        {
+          "type": "professionalImplementation",
+          "sourceUrl": "https://www.ebrun.com/20261209/728183.shtml",
+          "summary": "12月9日报道规则已执行，并解释内容等级与直播带货者星级、经营支持的关联。"
+        }
+      ]
+    },
+    {
+      "id": "marubeni-kitsch-acquisition-20261208",
+      "category": "洗护",
+      "title": "丸红收购护发品牌Kitsch，将其纳入美国消费业务平台",
+      "publishedAt": "2026-12-08",
+      "firstDisclosedAt": "2026-12-08",
+      "summary": "丸红宣布已收购美国护发与发饰品牌Kitsch的股权，使其成为子公司。Kitsch年销售额超过5亿美元、覆盖全球逾3.2万家门店；丸红拟以其为美国美妆个护业务的重要支点。官方未披露收购金额及持股比例。",
+      "industryImpact": [
+        "洗护品牌（分析）：成熟DTC品牌与大型商社的资金、零售关系结合，可能加快产品和渠道扩张；公告不证明中国经销权或代理合同已变更。"
+      ],
+      "score": 83,
+      "sourceMode": "official_disclosure",
+      "disclosureVerification": {
+        "publisherIdentityVerified": true,
+        "disclosureDateVerified": true,
+        "scope": "announcement",
+        "bodyRead": true
+      },
+      "sources": [
+        {
+          "name": "丸红收购公告",
+          "url": "https://www.marubeni.com/en/news/2026/release/00037.html",
+          "kind": "official"
+        }
+      ],
+      "level": "重要动态"
+    },
+    {
+      "id": "nestle-data-access-confirmed-20261210",
+      "category": "Target Group",
+      "title": "雀巢确认部分员工、消费者及合作伙伴数据遭未授权访问",
+      "publishedAt": "2026-12-10",
+      "firstDisclosedAt": "2026-12-07",
+      "materialNewProgressAt": "2026-12-10",
+      "summary": "雀巢12月10日确认，未获授权的第三方访问了部分公司数据，包括员工信息及部分消费者、合作伙伴数据。公司已采取遏制措施并聘请外部专家调查，称运营及客户服务未受影响；受影响人数、地区和具体品牌尚未披露。",
+      "industryImpact": [
+        "品牌与服务商协作（分析）：伙伴数据被访问可能增加冒名联系、账号及付款信息滥用风险；受影响地区与品牌未披露，不能据此认定中国或宠粮业务已受损。"
+      ],
+      "score": 82,
+      "sourceMode": "official_disclosure",
+      "disclosureVerification": {
+        "publisherIdentityVerified": true,
+        "disclosureDateVerified": true,
+        "scope": "announcement",
+        "bodyRead": true
+      },
+      "sources": [
+        {
+          "name": "雀巢网络安全事件声明",
+          "url": "https://www.nestle.com/media/news/cyber-security-incident-december-2026",
+          "kind": "official"
+        },
+        {
+          "name": "雀巢事件问答及更新",
+          "url": "https://www.nestle.com/ask-nestle/our-company/answers/cyber-security-incident",
+          "kind": "official"
+        }
+      ],
+      "level": "重要动态"
+    },
+    {
+      "id": "openai-gpt63-astra-20261211",
+      "category": "电商AI",
+      "title": "OpenAI发布GPT-6.3 Astra，扩展长时任务与原生音视频能力",
+      "publishedAt": "2026-12-11",
+      "firstDisclosedAt": "2026-12-11",
+      "summary": "OpenAI推出GPT-6.3 Astra，面向ChatGPT、Codex及API。官方称模型可直接处理声音与视频动态，减少只靠转写和抽帧的遗漏；Codex与Responses API的持续模式支持更长的多步骤任务，表现未经独立实测。",
+      "industryImpact": [
+        "直播与报表（分析）：音视频能力可用于同步分析直播回放的讲解、语气与动作；持续模式为跨文件对账和报告串联提供工具基础，国内平台接入及实际提效仍待验证。"
+      ],
+      "score": 79,
+      "sourceMode": "official_disclosure",
+      "disclosureVerification": {
+        "publisherIdentityVerified": true,
+        "disclosureDateVerified": true,
+        "scope": "announcement",
+        "bodyRead": true
+      },
+      "sources": [
+        {
+          "name": "OpenAI：Introducing GPT-6.3 Astra",
+          "kind": "official",
+          "url": "https://openai.com/index/introducing-gpt-6-3-astra/"
+        },
+        {
+          "name": "OpenAI模型发布记录（12月11日）",
+          "kind": "official",
+          "url": "https://help.openai.com/en/articles/9624314-model-release-notes"
+        }
+      ],
+      "level": "重要动态"
+    },
+    {
+      "id": "shiseido-anessa-europe-20261209",
+      "category": "护肤",
+      "title": "资生堂宣布安热沙将于2027年3月进入欧洲三国",
+      "publishedAt": "2026-12-09",
+      "firstDisclosedAt": "2026-12-09",
+      "summary": "资生堂宣布，安热沙将于2027年3月进入西班牙、意大利和法国，并推出面向当地需求的欧洲专供产品。此次扩张属于集团2030中期战略中强化防晒品类的安排。",
+      "industryImpact": [
+        "防晒（分析）：安热沙将以区域专供产品拓展欧洲，可能增加当地防晒品牌的竞争压力，也使区域产品与渠道组合进一步分化；尚未披露欧洲销售成效。"
+      ],
+      "score": 78,
+      "sourceMode": "official_disclosure",
+      "disclosureVerification": {
+        "publisherIdentityVerified": true,
+        "disclosureDateVerified": true,
+        "scope": "announcement",
+        "bodyRead": true
+      },
+      "sources": [
+        {
+          "name": "资生堂防晒市场扩张公告",
+          "url": "https://corp.shiseido.com/en/news/detail.html?n=00000000004264",
+          "kind": "official"
+        }
+      ],
+      "level": "重要动态"
+    },
+    {
+      "id": "transavia-petfood-plant-construction-complete-20261211",
+      "category": "宠物保健",
+      "title": "TRANSAVIA完成约2亿欧元宠粮厂建设，拟2027年获许可后启用",
+      "publishedAt": "2026-12-11",
+      "materialNewProgressAt": "2026-12-11",
+      "summary": "罗马尼亚食品企业TRANSAVIA宣布，约2亿欧元宠粮厂已完成建设及设备安装，犬猫干粮、湿粮设计产能约每日1000吨。计划于2027年启用，前提是取得所需许可并完成手续，面向本地及国际市场。",
+      "industryImpact": [
+        "宠物食品（分析）：家禽食品企业将原料与制造能力延伸至干湿宠粮，可能增加欧洲市场供给；设计产能不等于当前产量，也未披露中国准入或经销合作。"
+      ],
+      "score": 70,
+      "sourceMode": "official_disclosure",
+      "disclosureVerification": {
+        "publisherIdentityVerified": true,
+        "disclosureDateVerified": true,
+        "scope": "announcement",
+        "bodyRead": true
+      },
+      "sources": [
+        {
+          "name": "TRANSAVIA宠粮厂建设完成公告",
+          "url": "https://www.transavia.ro/en/transavia-completes-the-construction-and-equipping-of-the-largest-pet-food-factory-in-romania-after-an-investment-of-over-200-million-euros/",
+          "kind": "official"
+        }
+      ],
+      "level": "常规更新"
+    },
+    {
+      "id": "raycloud-fenghuo-acquisition-20261209",
+      "category": "Target Group",
+      "title": "光云拟3000万元收购风火聚志，整合发货及直播打单工具",
+      "publishedAt": "2026-12-09",
+      "eventAt": "2026-12-07",
+      "summary": "光云科技披露，拟以3000万元收购风火聚志100%股权，将风火递、风火码及弹幕捕手等发货与直播打单业务纳入电商SaaS体系。该关联交易尚需股东会审议，公告时尚未签约。",
+      "industryImpact": [
+        "订单履约（分析）：若交易完成，散单发货与直播扣号工具将与快递助手、快扣整合，可能减少跨工具协作成本；当前未披露迁移安排、客户覆盖或实际提效结果。"
+      ],
+      "score": 68,
+      "sourceMode": "official_disclosure",
+      "disclosureVerification": {
+        "publisherIdentityVerified": true,
+        "disclosureDateVerified": true,
+        "bodyRead": true,
+        "scope": "announcement"
+      },
+      "sources": [
+        {
+          "name": "光云科技｜购买股权暨关联交易公告",
+          "kind": "official",
+          "url": "https://static.cninfo.com.cn/finalpage/2026-12-09/1225714901.PDF",
+          "sourceChain": "raycloud-2026-047"
+        }
+      ],
+      "level": "常规更新"
+    }
+  ]
+},
+{
   "id": "2026-12-06",
   "dateRange": "2026.11.30—2026.12.06",
   "updatedAt": "2026-12-07",
