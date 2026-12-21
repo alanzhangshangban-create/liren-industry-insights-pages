@@ -1,5 +1,300 @@
 export const issues = [
 {
+  "id": "2026-12-20",
+  "dateRange": "2026.12.14—2026.12.20",
+  "updatedAt": "2026-12-21",
+  "items": [
+    {
+      "id": "chatgpt-work-skydive-20261214",
+      "category": "电商AI",
+      "title": "ChatGPT 合并 Chat 与 Work，桌面助手可按指令操作本机应用",
+      "publishedAt": "2026-12-14",
+      "materialNewProgressAt": "2026-12-18",
+      "summary": "OpenAI 将 Chat 与 Work 合并到同一对话，逐步向 Plus、Pro 和 Business 用户开放，复杂问题可在原对话自动切换到深度推理。桌面助手 Skydive 先在 Mac 推出，12月18日扩至 Windows，经授权可操作本机应用。",
+      "industryImpact": [
+        "经营复盘：发现退款率异常后，可在同一对话继续按店铺拆分退款原因，再将结果整理成云端表格和汇报页，无需切换到 Work。",
+        "桌面操作：在本机演示文稿中，可让 Skydive 调整图表并当场纠正。常规开放对象为符合地区条件的 Pro 用户和 Business 的 Premium 席位用户。中国大陆仍未列入 ChatGPT 和 OpenAI API 官方支持地区。"
+      ],
+      "score": 88,
+      "sourceMode": "official_disclosure",
+      "disclosureVerification": {
+        "publisherIdentityVerified": true,
+        "disclosureDateVerified": true,
+        "scope": "announcement",
+        "bodyRead": true
+      },
+      "sources": [
+        {
+          "name": "OpenAI｜Chat 与 Work 合并",
+          "url": "https://openai.com/index/chatgpt-for-your-most-ambitious-work/",
+          "kind": "official"
+        },
+        {
+          "name": "OpenAI｜Skydive 发布与更新",
+          "url": "https://openai.com/index/meet-skydive/",
+          "kind": "official"
+        },
+        {
+          "name": "OpenAI｜桌面功能权限",
+          "url": "https://help.openai.com/en/articles/20001745-using-skydive-on-mac-and-windows",
+          "kind": "official"
+        },
+        {
+          "name": "OpenAI｜支持地区",
+          "url": "https://help.openai.com/en/articles/7947663-chatgpt-and-openai-api-supported-countries-and-territories",
+          "kind": "official"
+        },
+        {
+          "name": "OpenAI｜API 地区",
+          "url": "https://developers.openai.com/api/docs/supported-countries",
+          "kind": "official"
+        }
+      ],
+      "level": "重大变化"
+    },
+    {
+      "id": "nbs-beauty-202611",
+      "category": "美妆",
+      "title": "11月化妆品零售额同比降3.3%，前11个月仍增4.6%",
+      "publishedAt": "2026-12-15",
+      "summary": "国家统计局数据显示，限额以上单位化妆品类零售额10月为546亿元，同比增长2.8%；11月为454亿元，同比下降3.3%。前11个月累计4,465亿元，同比增长4.6%。",
+      "industryImpact": [
+        "大促复盘：两个月的同比走势相反。若店铺把部分成交从11月提前到10月，单看11月会低估活动表现。统计口径包含线下销售，不能直接代替平台双11成交额。"
+      ],
+      "score": 87,
+      "sourceMode": "official_disclosure",
+      "disclosureVerification": {
+        "publisherIdentityVerified": true,
+        "disclosureDateVerified": true,
+        "scope": "announcement",
+        "bodyRead": true
+      },
+      "sources": [
+        {
+          "name": "国家统计局｜11月零售数据",
+          "url": "https://www.stats.gov.cn/xxgk/sjfb/zxfb2020/202612/t20261215_1966080.html",
+          "kind": "official"
+        },
+        {
+          "name": "国家统计局｜10月零售数据",
+          "url": "https://www.stats.gov.cn/zwfwck/sjfb/202611/t20261116_1965839.html",
+          "kind": "official"
+        }
+      ],
+      "level": "重大变化"
+    },
+    {
+      "id": "deepseek-flash-1214",
+      "category": "电商AI",
+      "title": "DeepSeek 更新 V4.1 Flash，用并行调用减少工具等待时间",
+      "publishedAt": "2026-12-14",
+      "summary": "DeepSeek 将 V4.1 Flash 更新至1214版，网页、App 和 API 同步上线。与1017版相比，新版在长任务中可同时调用多个工具，减少逐项等待。API 调用方式和价格不变。",
+      "industryImpact": [
+        "多店对账：接入获授权的订单、退款和物流接口后，可同时拉取三份明细，再按订单号找出已退货但未退款的订单。操作商家后台仍需另配工具和权限。"
+      ],
+      "score": 82,
+      "sourceMode": "official_disclosure",
+      "disclosureVerification": {
+        "publisherIdentityVerified": true,
+        "disclosureDateVerified": true,
+        "scope": "announcement",
+        "bodyRead": true
+      },
+      "sources": [
+        {
+          "name": "DeepSeek｜版本更新",
+          "url": "https://api-docs.deepseek.com/updates/",
+          "kind": "official"
+        },
+        {
+          "name": "阿里云百炼｜模型上线记录",
+          "url": "https://docs.bailian.console.aliyun.com/zh/model-studio/newly-released-models",
+          "kind": "official"
+        }
+      ],
+      "level": "重要动态"
+    },
+    {
+      "id": "loreal-armani-20261216",
+      "category": "Target Group",
+      "title": "欧莱雅拟入股阿玛尼集团10%，将获一个董事席位",
+      "publishedAt": "2026-12-16",
+      "summary": "阿玛尼基金会拟出让集团15%股权，其中欧莱雅拟受让10%并取得一个董事席位。基金会与阿玛尼继承人仍将持有多数股权。",
+      "industryImpact": [
+        "香水与美妆：欧莱雅此前已将阿玛尼美妆授权续至2050年。新交易涉及品牌方的董事席位，未披露中国分销权调整。"
+      ],
+      "score": 81,
+      "sourceMode": "official_disclosure",
+      "disclosureVerification": {
+        "publisherIdentityVerified": true,
+        "disclosureDateVerified": true,
+        "scope": "announcement",
+        "bodyRead": true
+      },
+      "sources": [
+        {
+          "name": "欧莱雅｜阿玛尼基金会公告",
+          "url": "https://www.loreal.com/en/press-release/group/fondazione-giorgio-armani-announces-the-sale-of-a-15-percent-stake/",
+          "kind": "official"
+        },
+        {
+          "name": "欧莱雅｜美妆授权协议",
+          "url": "https://www.loreal.com/fr/news/finance/l%27or%C3%A9al-et-armani-renouvellent-leur-partenariat-dans-le-domaine-de-la-beaut%C3%A9/",
+          "kind": "official"
+        }
+      ],
+      "level": "重要动态"
+    },
+    {
+      "id": "pg-drmtlgy-20261216",
+      "category": "护肤",
+      "title": "宝洁拟收购护肤品牌 DRMTLGY，创始人将继续负责运营",
+      "publishedAt": "2026-12-16",
+      "summary": "宝洁宣布拟收购 DRMTLGY，产品包括润色防晒保湿霜、精华和眼部修饰产品。交易尚待监管批准等条件满足，完成后两位创始人将继续领导品牌，保持独立运营。",
+      "industryImpact": [
+        "专业护肤：若交易完成，宝洁可通过该品牌的直营和零售渠道，同时触达寻找日常防晒与轻底妆的消费者。公告未披露中国上市安排。"
+      ],
+      "score": 80,
+      "sourceMode": "official_disclosure",
+      "disclosureVerification": {
+        "publisherIdentityVerified": true,
+        "disclosureDateVerified": true,
+        "scope": "announcement",
+        "bodyRead": true
+      },
+      "sources": [
+        {
+          "name": "宝洁｜收购公告",
+          "url": "https://us.pg.com/blogs/drmtlgy-to-join-pg-beauty-portfolio/",
+          "kind": "official"
+        }
+      ],
+      "level": "重要动态"
+    },
+    {
+      "id": "apple-qwen-20261215",
+      "category": "电商AI",
+      "title": "Apple 智能在中国正式推出，Siri 和写作工具接入千问",
+      "publishedAt": "2026-12-15",
+      "summary": "苹果在中国正式推出首批 Apple 智能功能，覆盖兼容的 iPhone、iPad 和 Mac。Siri 和设备语言须设为英文或简体中文。登录千问后，可从 Siri 和写作工具调用千问，符合条件的 iPhone 还可通过视觉智能调用。",
+      "industryImpact": [
+        "商品咨询：消费者可直接对着包装照片或产品说明书提问。规格、适用范围和用法能否从图片中清楚读出，可能影响回答的准确性。"
+      ],
+      "score": 80,
+      "sourceMode": "official_disclosure",
+      "disclosureVerification": {
+        "publisherIdentityVerified": true,
+        "disclosureDateVerified": true,
+        "scope": "announcement",
+        "bodyRead": true
+      },
+      "sources": [
+        {
+          "name": "苹果中国｜正式发布",
+          "url": "https://www.apple.com.cn/newsroom/2026/12/apple-intelligence-features-are-available-to-users-in-china/",
+          "kind": "official"
+        },
+        {
+          "name": "苹果中国｜此前测试安排",
+          "url": "https://www.apple.com.cn/newsroom/2026/10/apple-intelligence-features-are-coming-to-users-in-china/",
+          "kind": "official"
+        }
+      ],
+      "level": "重要动态"
+    },
+    {
+      "id": "cosmetic-inspection-48-202612",
+      "category": "洗护",
+      "title": "国家药监局通报39批次化妆品不符合规定，涉及洗发露、护发素等",
+      "publishedAt": "2026-12-18",
+      "summary": "上海药监12月18日转载国家药监局落款12月15日的第48号通告：39批次化妆品不符合规定，包括洗发露、护发素和染发产品。各地须责令相关经营者停止经营涉事产品，并调查进货查验记录。",
+      "industryImpact": [
+        "库存追溯：同一商品可能有多个供货方。按批号对照进货凭证、仓库库存和发货记录，才能定位受影响的订单。通告针对具体批次，不代表同品牌全线产品不合格。"
+      ],
+      "score": 79,
+      "sourceMode": "official_disclosure",
+      "disclosureVerification": {
+        "publisherIdentityVerified": true,
+        "disclosureDateVerified": true,
+        "scope": "announcement",
+        "bodyRead": true
+      },
+      "sources": [
+        {
+          "name": "上海药监｜转载国家药监局第48号通告",
+          "url": "https://yjj.sh.gov.cn/hzp/20261218/db5b471ff92c45048082ec2581f743f6.html",
+          "kind": "official"
+        },
+        {
+          "name": "新京报｜抽检名单解读",
+          "url": "https://www.bjnews.com.cn/detail/1797565056129054.html",
+          "kind": "media"
+        }
+      ],
+      "level": "重要动态"
+    },
+    {
+      "id": "gambol-canyoncreek-20261216",
+      "category": "宠物保健",
+      "title": "乖宝旗下汪臻醇将关闭国内线上官方店，不涉及线下和原授权渠道",
+      "publishedAt": "2026-12-18",
+      "eventAt": "2026-12-16",
+      "summary": "据蓝鲸新闻等报道，高端犬粮品牌汪臻醇将于2027年1月14日停止国内线上官方店运营。乖宝回应，线下门店和原授权渠道不在调整范围内，现有货品售完即止。",
+      "industryImpact": [
+        "渠道复购：各平台官店陆续关闭后，原有客户能否买到同款犬粮，将取决于其他正规渠道的剩余库存。官店销售下降不等于同等规模的需求消失。"
+      ],
+      "score": 72,
+      "sources": [
+        {
+          "name": "蓝鲸新闻｜官方店停业提示",
+          "url": "https://www.lanjinger.com/d/1797583531790895752",
+          "kind": "independent",
+          "sourceChain": "lanjing-store-notice"
+        },
+        {
+          "name": "南都湾财社｜公司回应",
+          "url": "https://weibo.com/ttarticle/p/show?id=2309405377488464773272",
+          "kind": "independent",
+          "sourceChain": "nandu-company-interview"
+        },
+        {
+          "name": "北京商报｜各平台在售情况（新浪转载）",
+          "url": "https://finance.sina.com.cn/jjxw/2026-12-20/doc-inkeuwhf9562462.shtml",
+          "kind": "independent",
+          "sourceChain": "beijing-business-platform-check"
+        }
+      ],
+      "level": "重要动态"
+    },
+    {
+      "id": "huibo-huizhijian-20261218",
+      "category": "Target Group",
+      "title": "慧博推出「慧智见」，按单品对照 AI 推荐和店铺实付订单",
+      "publishedAt": "2026-12-18",
+      "summary": "慧博科技面向电商零售企业推出「慧智见」。在平台开放和商家授权范围内，商家可按同一商品规格、同一统计周期，对照 AI 推荐、商品卡展示价格与店铺实付订单。",
+      "industryImpact": [
+        "单品转化：某款商品被频繁推荐、订单却没增长时，可先核对推荐的是哪种规格、展示价是否与在售价格一致。同期对照不能证明订单由 AI 带来。"
+      ],
+      "score": 72,
+      "sourceMode": "official_disclosure",
+      "disclosureVerification": {
+        "publisherIdentityVerified": true,
+        "disclosureDateVerified": true,
+        "scope": "announcement",
+        "bodyRead": true
+      },
+      "sources": [
+        {
+          "name": "慧博科技｜方案与授权范围",
+          "url": "https://www.hbtech.cn/news/2321.html",
+          "kind": "official"
+        }
+      ],
+      "level": "重要动态"
+    }
+  ]
+},
+{
   "id": "2026-12-13",
   "dateRange": "2026.12.07—2026.12.13",
   "updatedAt": "2026-12-14",
