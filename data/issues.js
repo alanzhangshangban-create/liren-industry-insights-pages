@@ -7,10 +7,10 @@ export const issues = [
     {
       "id": "chatgpt-work-skydive-20261214",
       "category": "电商AI",
-      "title": "ChatGPT 合并 Chat 与 Work，桌面助手可按指令操作本机应用",
+      "title": "ChatGPT 桌面助手 Skydive 登陆 Mac 和 Windows，可按指令操作本机应用",
       "publishedAt": "2026-12-14",
       "materialNewProgressAt": "2026-12-18",
-      "summary": "OpenAI 将 Chat 与 Work 合并到同一对话，逐步向 Plus、Pro 和 Business 用户开放，复杂问题可在原对话自动切换到深度推理。桌面助手 Skydive 先在 Mac 推出，12月18日扩至 Windows，经授权可操作本机应用。",
+      "summary": "经用户授权，Skydive 可在本机应用中操作文件、修改演示文稿。OpenAI 还将 Chat 与 Work 合并到同一对话，逐步向 Plus、Pro 和 Business 用户开放，复杂问题可在原对话切换到深度推理。",
       "industryImpact": [
         "经营复盘：发现退款率异常后，可在同一对话继续按店铺拆分退款原因，再将结果整理成云端表格和汇报页，无需切换到 Work。",
         "桌面操作：在本机演示文稿中，可让 Skydive 调整图表并当场纠正。常规开放对象为符合地区条件的 Pro 用户和 Business 的 Premium 席位用户。中国大陆仍未列入 ChatGPT 和 OpenAI API 官方支持地区。"
@@ -25,13 +25,13 @@ export const issues = [
       },
       "sources": [
         {
-          "name": "OpenAI｜Chat 与 Work 合并",
-          "url": "https://openai.com/index/chatgpt-for-your-most-ambitious-work/",
+          "name": "OpenAI｜Skydive 发布与更新",
+          "url": "https://openai.com/index/meet-skydive/",
           "kind": "official"
         },
         {
-          "name": "OpenAI｜Skydive 发布与更新",
-          "url": "https://openai.com/index/meet-skydive/",
+          "name": "OpenAI｜Chat 与 Work 合并",
+          "url": "https://openai.com/index/chatgpt-for-your-most-ambitious-work/",
           "kind": "official"
         },
         {
@@ -51,6 +51,48 @@ export const issues = [
         }
       ],
       "level": "重大变化"
+    },
+    {
+      "id": "shanghai-geo-guidelines-20261209",
+      "category": "电商AI",
+      "businessLine": "GEO",
+      "title": "上海发布 GEO 合规指引：虚假投放换来的 AI 排名不得用于收费或验收",
+      "publishedAt": "2026-12-09",
+      "firstDisclosedAt": "2026-12-09",
+      "effectiveAt": "2026-12-09",
+      "eventType": "policy",
+      "summary": "上海市市场监管局明确，在沪开展商业营销类 GEO（生成式引擎优化）时，服务商不得凭投放虚假内容取得的 AI 排名或引用收费、验收。品牌方也须保证商品资料和证明材料真实有效。",
+      "industryImpact": [
+        "服务验收：以“敏感肌面霜推荐”为例，品牌可以追溯 AI 引用的测评原文，核对试用记录和功效依据。真实引用仍可跟踪，靠编造试用体验获得的推荐位次不能用来结算。"
+      ],
+      "score": 88,
+      "level": "重大变化",
+      "sourceMode": "official_disclosure",
+      "disclosureVerification": {
+        "publisherIdentityVerified": true,
+        "disclosureDateVerified": true,
+        "scope": "announcement",
+        "bodyRead": true
+      },
+      "implementationEvidence": [
+        {
+          "type": "professionalImplementation",
+          "sourceUrl": "https://www.geo.cn/news/220.html",
+          "summary": "龙搜GEO解读第九条，提出在合同验收时核对商品资料、问答依据和发布记录。"
+        }
+      ],
+      "sources": [
+        {
+          "name": "上海市政府｜合规指引原文",
+          "url": "https://www.shanghai.gov.cn/gwk/search/content/2c984ad6a21a8c5901a258c51c284b1a",
+          "kind": "official"
+        },
+        {
+          "name": "龙搜GEO｜服务验收解读",
+          "url": "https://www.geo.cn/news/220.html",
+          "kind": "professional"
+        }
+      ]
     },
     {
       "id": "nbs-beauty-202611",
@@ -166,37 +208,6 @@ export const issues = [
         {
           "name": "宝洁｜收购公告",
           "url": "https://us.pg.com/blogs/drmtlgy-to-join-pg-beauty-portfolio/",
-          "kind": "official"
-        }
-      ],
-      "level": "重要动态"
-    },
-    {
-      "id": "apple-qwen-20261215",
-      "category": "电商AI",
-      "title": "Apple 智能在中国正式推出，Siri 和写作工具接入千问",
-      "publishedAt": "2026-12-15",
-      "summary": "苹果在中国正式推出首批 Apple 智能功能，覆盖兼容的 iPhone、iPad 和 Mac。Siri 和设备语言须设为英文或简体中文。登录千问后，可从 Siri 和写作工具调用千问，符合条件的 iPhone 还可通过视觉智能调用。",
-      "industryImpact": [
-        "商品咨询：消费者可直接对着包装照片或产品说明书提问。规格、适用范围和用法能否从图片中清楚读出，可能影响回答的准确性。"
-      ],
-      "score": 80,
-      "sourceMode": "official_disclosure",
-      "disclosureVerification": {
-        "publisherIdentityVerified": true,
-        "disclosureDateVerified": true,
-        "scope": "announcement",
-        "bodyRead": true
-      },
-      "sources": [
-        {
-          "name": "苹果中国｜正式发布",
-          "url": "https://www.apple.com.cn/newsroom/2026/12/apple-intelligence-features-are-available-to-users-in-china/",
-          "kind": "official"
-        },
-        {
-          "name": "苹果中国｜此前测试安排",
-          "url": "https://www.apple.com.cn/newsroom/2026/10/apple-intelligence-features-are-coming-to-users-in-china/",
           "kind": "official"
         }
       ],
