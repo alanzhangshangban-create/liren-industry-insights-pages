@@ -7,13 +7,14 @@ export const issues = [
     {
       "id": "chatgpt-work-skydive-20261214",
       "category": "电商AI",
-      "title": "ChatGPT 桌面助手 Skydive 登陆 Mac 和 Windows，可按指令操作本机应用",
+      "title": "OpenAI 推出桌面助手 Skydive，AI 迈向实时协同操作",
       "publishedAt": "2026-12-14",
       "materialNewProgressAt": "2026-12-18",
-      "summary": "经用户授权，Skydive 可在本机应用中操作文件、修改演示文稿。OpenAI 还将 Chat 与 Work 合并到同一对话，逐步向 Plus、Pro 和 Business 用户开放，复杂问题可在原对话切换到深度推理。",
+      "summary": "ChatGPT 以往的 Computer Use 靠逐步截图判断操作结果。Skydive 持续接收桌面视频流，能按语音或文字指令跨软件操作，用户可随时纠正。Mac 和 Windows 版均已推出，中国大陆尚未列入官方支持地区。",
       "industryImpact": [
-        "经营复盘：发现退款率异常后，可在同一对话继续按店铺拆分退款原因，再将结果整理成云端表格和汇报页，无需切换到 Work。",
-        "桌面操作：在本机演示文稿中，可让 Skydive 调整图表并当场纠正。常规开放对象为符合地区条件的 Pro 用户和 Business 的 Premium 席位用户。中国大陆仍未列入 ChatGPT 和 OpenAI API 官方支持地区。"
+        "店铺运营：大促前，可尝试让 AI 对照活动页、商品详情页和购物车，列出到手价、赠品门槛不一致的商品，交由运营复核。",
+        "直播运营：有望根据屏幕上的互动和成交变化提醒场控，标记试色、上脸演示等片段的回放时间，供剪辑人员筛选。国内直播平台兼容性尚未验证。",
+        "视觉制作：已有媒体实测用语音指挥 Skydive 在 Photoshop 中裁剪、合成并导出图片。制作商品图时，设计师可边看效果边调整构图。"
       ],
       "score": 88,
       "sourceMode": "official_disclosure",
@@ -30,23 +31,23 @@ export const issues = [
           "kind": "official"
         },
         {
-          "name": "OpenAI｜Chat 与 Work 合并",
-          "url": "https://openai.com/index/chatgpt-for-your-most-ambitious-work/",
+          "name": "OpenAI｜实时操作说明",
+          "url": "https://learn.chatgpt.com/docs/features/skydive",
           "kind": "official"
         },
         {
-          "name": "OpenAI｜桌面功能权限",
-          "url": "https://help.openai.com/en/articles/20001745-using-skydive-on-mac-and-windows",
-          "kind": "official"
+          "name": "CustomFit｜店铺巡检场景",
+          "url": "https://www.customfit.ai/blog/ai-ecommerce/chatgpt-skydive-shopify-cro",
+          "kind": "professional"
+        },
+        {
+          "name": "TechRadar｜Photoshop 实测",
+          "url": "https://www.techradar.com/ai-platforms-assistants/chatgpt/i-gave-chatgpt-skydive-control-of-my-mac-and-used-photoshop-without-touching-my-keyboard-it-was-as-wild-as-it-sounds",
+          "kind": "independent"
         },
         {
           "name": "OpenAI｜支持地区",
           "url": "https://help.openai.com/en/articles/7947663-chatgpt-and-openai-api-supported-countries-and-territories",
-          "kind": "official"
-        },
-        {
-          "name": "OpenAI｜API 地区",
-          "url": "https://developers.openai.com/api/docs/supported-countries",
           "kind": "official"
         }
       ],
