@@ -12,9 +12,8 @@ export const issues = [
       "materialNewProgressAt": "2026-12-18",
       "summary": "ChatGPT 以往的 Computer Use 靠逐步截图判断操作结果。Skydive 持续接收桌面视频流，能按语音或文字指令跨软件操作，用户可随时纠正。Mac 和 Windows 版均已推出，中国大陆尚未列入官方支持地区。",
       "industryImpact": [
-        "店铺运营：大促前，可尝试让 AI 对照活动页、商品详情页和购物车，列出到手价、赠品门槛不一致的商品，交由运营复核。",
-        "直播运营：有望根据屏幕上的互动和成交变化提醒场控，标记试色、上脸演示等片段的回放时间，供剪辑人员筛选。国内直播平台兼容性尚未验证。",
-        "视觉制作：已有媒体实测用语音指挥 Skydive 在 Photoshop 中裁剪、合成并导出图片。制作商品图时，设计师可边看效果边调整构图。"
+        "直播运营：直播间进房人数上升、商品点击率却下滑时，AI 有望结合屏幕上的试色画面和评论，提醒场控核对商品链接是否对应当前色号，再由场控决定补讲还是换品。",
+        "内容生产：机位预设好后，AI 有望按口令在导播软件中切到上脸特写、调出色卡，并标记互动高峰供剪辑。场控、导播和剪辑可共用时间标记，减少重复回看。国内平台适配及实际降本效果尚未验证。"
       ],
       "score": 88,
       "sourceMode": "official_disclosure",
@@ -34,16 +33,6 @@ export const issues = [
           "name": "OpenAI｜实时操作说明",
           "url": "https://learn.chatgpt.com/docs/features/skydive",
           "kind": "official"
-        },
-        {
-          "name": "CustomFit｜店铺巡检场景",
-          "url": "https://www.customfit.ai/blog/ai-ecommerce/chatgpt-skydive-shopify-cro",
-          "kind": "professional"
-        },
-        {
-          "name": "TechRadar｜Photoshop 实测",
-          "url": "https://www.techradar.com/ai-platforms-assistants/chatgpt/i-gave-chatgpt-skydive-control-of-my-mac-and-used-photoshop-without-touching-my-keyboard-it-was-as-wild-as-it-sounds",
-          "kind": "independent"
         },
         {
           "name": "OpenAI｜支持地区",
