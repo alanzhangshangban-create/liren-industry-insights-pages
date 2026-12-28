@@ -1,5 +1,277 @@
 export const issues = [
 {
+  "id": "2026-12-27",
+  "dateRange": "2026.12.21—2026.12.27",
+  "updatedAt": "2026-12-28",
+  "items": [
+    {
+      "id": "douyin-global-nutrition-20261225",
+      "category": "电商AI",
+      "title": "抖音全球购公示营养保健品新规：带货短视频先审，部分商品限挂车",
+      "publishedAt": "2026-12-25",
+      "summary": "按公示安排，新规拟于2027年2月15日生效。全球购营养保健及特医食品类带货短视频须审核后发布，通常在24小时内完成。含特定成分的商品不得进入精选联盟或直播间购物车，定向试点商品可例外。",
+      "industryImpact": [
+        "跨境保健：挂商品的视频在审核通过前仅作者可见，临开播才发布的预热视频可能赶不上引流。",
+        "达人分销：国金证券以若羽臣旗下斐萃为例。若含雌马酚的小粉瓶未获试点资格，达人将无法通过精选联盟选品，直播间也不能挂车，并非全店禁售。"
+      ],
+      "score": 91,
+      "level": "重大变化",
+      "sourceMode": "official_disclosure",
+      "disclosureVerification": {
+        "publisherIdentityVerified": true,
+        "disclosureDateVerified": true,
+        "scope": "announcement",
+        "bodyRead": true
+      },
+      "sources": [
+        {
+          "name": "抖音电商｜全球购内容场管理规范",
+          "url": "https://school.jinritemai.com/doudian/web/article/aJvbkepYAfBA?biz_from=rule_center_entry_public",
+          "kind": "official"
+        },
+        {
+          "name": "国金证券｜斐萃商品适用分析",
+          "url": "https://stock.finance.sina.com.cn/stock/go.php/vReport_Show/kind/lastest/rptid/851714803270/index.phtml",
+          "kind": "analysis"
+        }
+      ],
+      "eventType": "policy",
+      "materialNewProgressAt": "2026-12-25",
+      "implementationEvidence": [
+        {
+          "type": "professionalImplementation",
+          "sourceUrl": "https://stock.finance.sina.com.cn/stock/go.php/vReport_Show/kind/lastest/rptid/851714803270/index.phtml"
+        }
+      ],
+      "firstDisclosedAt": "2026-12-18",
+      "effectiveAt": "2027-02-15"
+    },
+    {
+      "id": "tianyuan-taotong-transfer-20261221",
+      "category": "Target Group",
+      "title": "天元宠物控股电商服务商淘通科技，持股升至99.71%",
+      "publishedAt": "2026-12-21",
+      "summary": "天元宠物收购的淘通科技89.71%股权已完成过户，持股比例由10%升至99.71%。淘通为宠物、快消等品牌提供电商销售、代运营和数字营销服务。",
+      "industryImpact": [
+        "宠物食品：天元的分销业务和淘通的店铺运营进入同一集团。若品牌授权允许，分销团队可按天猫、京东各规格主粮的销量安排补货，减少大促前反复核对库存的时间。"
+      ],
+      "score": 88,
+      "level": "重大变化",
+      "sourceMode": "official_disclosure",
+      "disclosureVerification": {
+        "publisherIdentityVerified": true,
+        "disclosureDateVerified": true,
+        "scope": "announcement",
+        "bodyRead": true
+      },
+      "sources": [
+        {
+          "name": "天元宠物｜过户公告（新浪披露）",
+          "url": "https://vip.stock.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?id=12774057&stockid=301335",
+          "kind": "official"
+        },
+        {
+          "name": "国泰海通｜过户核查意见",
+          "url": "https://www.cfi.net.cn/p20261221001402.html",
+          "kind": "transaction_document"
+        },
+        {
+          "name": "北京商报｜淘通的渠道与业务",
+          "url": "https://finance.eastmoney.com/a/202612233962485834.html",
+          "kind": "background"
+        }
+      ],
+      "eventAt": "2026-12-21"
+    },
+    {
+      "id": "chatgpt-dot-meetings-20261222",
+      "category": "电商AI",
+      "title": "ChatGPT 会议助手 dot 可在会中答疑，主动起草跟进材料",
+      "publishedAt": "2026-12-22",
+      "summary": "Record 已能转写并在会后整理纪要。经全体参会者同意，dot 还能在会中私下答疑，并按口头承诺起草材料供审核。该功能向符合条件的 Mac 版 Business 和 Enterprise 用户分批开放，后者需管理员启用。中国大陆未列入官方支持地区。",
+      "industryImpact": [
+        "大促运营：品牌临时调整满赠门槛时，运营可让助手回查刚才说的是“直播间”还是“全店”。若会上没说清，可当场追问，再按确认结果核对活动配置。"
+      ],
+      "score": 85,
+      "level": "重大变化",
+      "sourceMode": "official_disclosure",
+      "disclosureVerification": {
+        "publisherIdentityVerified": true,
+        "disclosureDateVerified": true,
+        "scope": "announcement",
+        "bodyRead": true
+      },
+      "sources": [
+        {
+          "name": "OpenAI｜12月22日更新",
+          "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+          "kind": "official"
+        },
+        {
+          "name": "OpenAI｜dot 会议功能",
+          "url": "https://help.openai.com/en/articles/20001530-getting-started-with-your-dot",
+          "kind": "official"
+        },
+        {
+          "name": "OpenAI｜原有 Record 能力",
+          "url": "https://help.openai.com/en/articles/11487532-chatgpt-record",
+          "kind": "official"
+        },
+        {
+          "name": "OpenAI｜支持地区",
+          "url": "https://help.openai.com/en/articles/7947663-chatgpt-and-openai-api-supported-countries-and-territories",
+          "kind": "official"
+        }
+      ]
+    },
+    {
+      "id": "aupres-shareholders-20261222",
+      "category": "护肤",
+      "title": "欧珀莱运营公司股东变更，资生堂退出股东名单",
+      "publishedAt": "2026-12-25",
+      "summary": "据亿邦动力报道，资生堂丽源于12月22日变更股东。IDG 方面两家持股平台合计持股95%，管理团队持股平台占5%，与资生堂11月披露的转让方案一致。",
+      "industryImpact": [
+        "护肤渠道：按转让协议，资生堂在过渡期仍支持新品研发和原料供应。对经销商而言，股东变了，现有产品的供货安排未必同步切换。"
+      ],
+      "score": 79,
+      "level": "重要动态",
+      "sources": [
+        {
+          "name": "亿邦动力｜股东变更报道",
+          "url": "https://www.ebrun.com/20261225/731379.shtml",
+          "kind": "independent",
+          "sourceChain": "ebrun-20261225-registration"
+        },
+        {
+          "name": "资生堂｜股权转让与过渡安排",
+          "url": "https://corp.shiseido.com/en/ir/pdf/ir20261117_319.pdf#page=1",
+          "kind": "official",
+          "sourceChain": "shiseido-20261117-transfer-terms"
+        }
+      ],
+      "eventAt": "2026-12-22"
+    },
+    {
+      "id": "voyager-gpt-ada-20261221",
+      "category": "电商AI",
+      "title": "OpenAI 向部分合作方开放 GPT-Ada，展示从视频还原三维动作",
+      "publishedAt": "2026-12-21",
+      "summary": "Astra 已能搭建可编辑的三维场景。OpenAI 此次展示了 GPT-Ada 如何从影片片段和设定图中提取角色动作，再为未拍过的场景生成动画。首批测试限 Voyager 计划选定的企业和研究机构。",
+      "industryImpact": [
+        "品牌内容：有了虚拟代言人的既有短片，团队有望沿用角色的动作习惯，制作开礼盒、递新品等新镜头。商品外观和手部动作仍需核对，演示不代表商家已能直接使用。"
+      ],
+      "score": 75,
+      "level": "重要动态",
+      "sourceMode": "official_disclosure",
+      "disclosureVerification": {
+        "publisherIdentityVerified": true,
+        "disclosureDateVerified": true,
+        "scope": "announcement",
+        "bodyRead": true
+      },
+      "sources": [
+        {
+          "name": "OpenAI｜Voyager 计划",
+          "url": "https://openai.com/index/voyager/",
+          "kind": "official"
+        },
+        {
+          "name": "OpenAI｜动作与三维制作演示",
+          "url": "https://openai.com/index/next-generation-game-development/",
+          "kind": "official"
+        },
+        {
+          "name": "OpenAI｜Astra 建模案例",
+          "url": "https://developers.openai.com/blog/architectural-visualization-with-astra",
+          "kind": "official"
+        }
+      ]
+    },
+    {
+      "id": "yuyu-buddy-bites-20261221",
+      "category": "宠物保健",
+      "title": "韩国药企 Yuyu Pharma 投资宠粮订阅品牌 Buddy Bites",
+      "publishedAt": "2026-12-21",
+      "summary": "Yuyu Pharma 披露，Buddy Bites 在香港和新加坡销售犬猫粮，订阅客户至少1万名。消费者可选择宠粮种类和配送周期，品牌按约定日期定期发货。",
+      "industryImpact": [
+        "宠粮复购：订阅排期能提前显示下月哪些规格要补货。以新加坡站为例，用户可以跳过配送或改期，直接按订阅人数备货可能高估当月发货量。"
+      ],
+      "score": 71,
+      "level": "重要动态",
+      "sourceMode": "official_disclosure",
+      "disclosureVerification": {
+        "publisherIdentityVerified": true,
+        "disclosureDateVerified": true,
+        "scope": "announcement",
+        "bodyRead": true
+      },
+      "sources": [
+        {
+          "name": "Yuyu Pharma｜投资公告（韩文）",
+          "url": "https://www.yuyu.co.kr/ko/pr/newsView/359/",
+          "kind": "official"
+        },
+        {
+          "name": "Buddy Bites｜新加坡订阅说明",
+          "url": "https://www.buddybites.sg/pages/subscription-landing",
+          "kind": "official"
+        }
+      ]
+    },
+    {
+      "id": "jingan-beauty-voucher-20261226",
+      "category": "美妆",
+      "title": "上海静安跨年券覆盖美妆，五档随机减改为六档固定减",
+      "publishedAt": "2026-12-25",
+      "summary": "12月26日至2027年1月4日，静安跨年券限参与门店到店用支付宝“碰一下”，每人每天一次，额度有限。先扣商家优惠，再按优惠后金额计算，满1888元减188元，最高减1288元。",
+      "industryImpact": [
+        "美妆套装：以商家优惠后1888元的礼盒为例，满足核销条件时实付1700元。若店内再减1元，反而跌出首档，实付1887元。线上线下比价要看叠加后的到手价。"
+      ],
+      "score": 69,
+      "level": "常规更新",
+      "sourceMode": "official_disclosure",
+      "disclosureVerification": {
+        "publisherIdentityVerified": true,
+        "disclosureDateVerified": true,
+        "scope": "announcement",
+        "bodyRead": true
+      },
+      "sources": [
+        {
+          "name": "静安区政府｜跨年券核销规则",
+          "url": "https://www.shanghai.gov.cn/nw17239/20261225/c5e0fcbe58664ac39501c6faa0832f97.html",
+          "kind": "official"
+        },
+        {
+          "name": "静安区政府｜新旧活动衔接",
+          "url": "https://www.shanghai.gov.cn/nw17239/20261224/3635edacedeb4a599fe104c81c8d1e2b.html",
+          "kind": "official"
+        },
+        {
+          "name": "上海发布｜前一轮随机立减",
+          "url": "https://www.shanghai.gov.cn/nw17239/20261130/4a3b967f67ca4752b204ee17684e1af9.html",
+          "kind": "official"
+        },
+        {
+          "name": "上海本地宝｜商家查询和使用说明",
+          "url": "https://sh.bendibao.com/youhui/20261225/311086.shtm",
+          "kind": "implementation_reference"
+        }
+      ],
+      "eventType": "policy",
+      "implementationEvidence": [
+        {
+          "type": "regulatorInterpretation",
+          "sourceUrl": "https://www.shanghai.gov.cn/nw17239/20261225/c5e0fcbe58664ac39501c6faa0832f97.html",
+          "scope": "静安区政府活动核销细则第3、4条：先扣商家优惠，限到店。"
+        }
+      ],
+      "effectiveAt": "2026-12-26",
+      "firstDisclosedAt": "2026-12-24"
+    }
+  ]
+},
+{
   "id": "2026-12-20",
   "dateRange": "2026.12.14—2026.12.20",
   "updatedAt": "2026-12-21",
