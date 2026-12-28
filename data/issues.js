@@ -11,8 +11,9 @@ export const issues = [
       "publishedAt": "2026-12-25",
       "summary": "按公示安排，新规拟于2027年2月15日生效。全球购营养保健及特医食品类带货短视频须审核后发布，通常在24小时内完成。含特定成分的商品不得进入精选联盟或直播间购物车，定向试点商品可例外。",
       "industryImpact": [
-        "跨境保健：挂商品的视频在审核通过前仅作者可见，临开播才发布的预热视频可能赶不上引流。",
-        "达人分销：国金证券以若羽臣旗下斐萃为例。若含雌马酚的小粉瓶未获试点资格，达人将无法通过精选联盟选品，直播间也不能挂车，并非全店禁售。"
+        "跨境保健：带货短视频通过审核前仅作者可见，临开播才发可能错过预热。直播选品还要看复配成分，不能只看主打原料。",
+        "蓓养乐：对照平台32项清单，官网四款产品中三款涉及列明成分：复原小红瓶含共晶尿石素A，焕能小金瓶含甘氨酸镁，光子滤镜2.0含脂质体还原型谷胱甘肽。眼回春已披露的核心成分暂未匹配。",
+        "直播与分销：若平台将上述三款或国金证券提及的斐萃小粉瓶（含雌马酚）识别为受限商品，且未获定向试点资格，新规生效后，相关商品将无法在品牌自播和达人直播中挂车，也不能通过精选联盟分销。"
       ],
       "score": 91,
       "level": "重大变化",
@@ -27,6 +28,31 @@ export const issues = [
         {
           "name": "抖音电商｜全球购内容场管理规范",
           "url": "https://school.jinritemai.com/doudian/web/article/aJvbkepYAfBA?biz_from=rule_center_entry_public",
+          "kind": "official"
+        },
+        {
+          "name": "抖音全球购｜32项成分清单",
+          "url": "https://bytedance.larkoffice.com/wiki/XWENwEN14icsTukNHICcusFYnWh",
+          "kind": "official"
+        },
+        {
+          "name": "蓓养乐｜复原小红瓶",
+          "url": "https://www.lrlz.com/Cn/index/beyangle_red.html",
+          "kind": "official"
+        },
+        {
+          "name": "蓓养乐｜焕能小金瓶",
+          "url": "https://www.lrlz.com/Cn/index/beyangle_gold.html",
+          "kind": "official"
+        },
+        {
+          "name": "蓓养乐｜光子滤镜2.0",
+          "url": "https://www.lrlz.com/Cn/index/beyangle_filter.html",
+          "kind": "official"
+        },
+        {
+          "name": "蓓养乐｜眼回春",
+          "url": "https://www.lrlz.com/Cn/index/beyangle_eye.html",
           "kind": "official"
         },
         {
